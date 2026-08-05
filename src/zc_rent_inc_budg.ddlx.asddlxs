@@ -1,0 +1,25 @@
+@Metadata.layer: #CORE
+annotate view ZC_RENT_INC_BUDG
+    with 
+{
+    @UI.lineItem: [{ position: 10 }]
+    WBSElementExternalID;
+    @UI.lineItem: [{ position: 20 }]
+    ProfitCenter;
+    @UI.lineItem: [{ position: 30 }]
+    RealEstateContract;
+    @UI.lineItem: [{ position: 40 }]
+    BusinessPartnerFullName;
+    @UI.lineItem: [{ position: 50 }]
+    ContractStartDate;
+    @UI.lineItem: [{ position: 60 }]
+    ContractEndDate;
+    @UI.lineItem: [{ position: 70 }]
+    REStatusObject;
+    @UI.lineItem: [{ position: 80 }]
+    REUnitPrice;
+    @UI.hidden: true
+    InternalRealEstateNumber;
+    @UI.hidden: true
+    BusinessPartner;
+}

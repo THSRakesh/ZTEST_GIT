@@ -1,0 +1,11 @@
+unmanaged implementation in class zbp_i_rent_inc_budg unique;
+strict ( 2 );
+
+define behavior for ZI_RENT_INC_BUDG //alias <alias_name>
+//late numbering
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+
+}

@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definition'
+define service ZUI_SEE_HOLD {
+  expose ZC_RENT_INC_BUDG as Rent_Income_Budgeting;
+}
